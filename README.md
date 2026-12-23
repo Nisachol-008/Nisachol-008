@@ -41,7 +41,7 @@
   <tr>
     <td align="center">
       <br>
-      <img src="LINK_AI_POSTER" width="420" alt="สร้างคลิปและโปสเตอร์ด้วย AI"><br><br>
+      <img src="เกียร์ติบัติAl.PNG" width="420" alt="สร้างคลิปและโปสเตอร์ด้วย AI"><br><br>
       <sub>ฝึกอบรม · ก.ค. 2569</sub><br>
       <img src="https://img.shields.io/badge/Training-Completed-cdb4db?style=flat-square" alt="Completed">
     </td>
