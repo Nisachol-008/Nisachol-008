@@ -25,7 +25,7 @@
 <table align="center">
   <tr>
     <td align="center" valign="bottom" width="50%">
-      <img src="cert-google-ai.jpg" height="220" alt="Google AI Essentials"><br><br>
+      <img src="เกียร์ติบัติGoogle.JPG" height="220" alt="Google AI Essentials"><br><br>
       <b>Google AI Essentials</b><br>
       <sub>Google · Coursera · ก.ย. 2568</sub><br>
       <a href="https://coursera.org/verify/specialization/ES5AI4DFJ3GO"><img src="https://img.shields.io/badge/Verify-Certificate-14b8a6?style=flat-square&logo=coursera&logoColor=white" alt="Verify"></a>
