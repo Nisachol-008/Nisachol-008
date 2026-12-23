@@ -33,7 +33,7 @@
       <img src="LINK_GOOGLE" width="100%" alt="Google AI Essentials">
     </td>
     <td align="center" valign="middle">
-      <img เกียร์ติบัติAl.PNG" width="100%" alt="สร้างคลิปและโปสเตอร์ด้วย AI">
+      <img src="LINK_AI_POSTER" width="100%" alt="สร้างคลิปและโปสเตอร์ด้วย AI">
     </td>
   </tr>
   <tr>
