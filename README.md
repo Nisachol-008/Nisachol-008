@@ -13,8 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:nisa_ch@icloud.com"><img src="https://img.shields.io/badge/Email-Contact_Me-ff8fab?style=for-the-badge&logo=icloud&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Nisachol-008"><img src="https://img.shields.io/badge/GitHub-Nisachol--008-b5838d?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  
 </p>
 
 <h2 align="center">🧁 Tech Stack & Tools 🧁</h2>
