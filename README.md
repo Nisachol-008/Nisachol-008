@@ -7,7 +7,7 @@
   <a href="mailto:nisa_ch@icloud.com">
     <img src="https://img.shields.io/badge/Email-nisa__ch%40icloud.com-D14836?style=for-the-badge&logo=icloud&logoColor=white" alt="Email" />
   </a>
-  <a href="tel:097-301-0918">
+  <a href="tel:0933651969">
     <img src="https://img.shields.io/badge/Tel-093--365--1969-22C55E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
   </a>
   <a href="https://www.x.com/nisa_20.03" target="_blank" rel="noreferrer">
@@ -20,7 +20,7 @@
 ### 👤 About Me / ข้อมูลส่วนตัว
 - 📛 **ชื่อ-นามสกุล:** นางสาวนิศาชล ขาวเหลือง (Nisachol Khawlueang)
 - 📍 **ที่อยู่:** หมู่ 12 ต.กระบี่น้อย อ.เมือง จ.กระบี่ (Krabi, Thailand)
-- 📞 **เบอร์โทรศัพท์:** 097-301-0918
+- 📞 **เบอร์โทรศัพท์:** 093-365-1969
 - ✉️ **อีเมล:** [nisa_ch@icloud.com](mailto:nisa_ch@icloud.com)
 
 ---
@@ -40,7 +40,16 @@
 
 ---
 
+### 🏆 Certificates / เกียรติบัตรและประกาศนียบัตร
 
+<div align="center">
+  <!-- แบบเลื่อนเอง (GIF) หากต้องการแบบรูปคู่กันนิ่งๆ ให้เปลี่ยนเป็น src="certificates-combined.png" -->
+  <img src="certificates-slide.gif" width="750" alt="Nisachol Certificates Slideshow" />
+  <br /><br />
+  <a href="https://coursera.org/verify/specialization/ESSAI4DFJ3GO" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Verify-Google_AI_Essentials-0891b2?style=for-the-badge&logo=coursera&logoColor=white" alt="Verify Google AI Essentials" />
+  </a>
+</div>
 
 ---
 
