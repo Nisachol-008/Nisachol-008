@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffafcc,50:ffc8dd,100:cdb4db&height=200&section=header&text=%F0%9F%8C%B8%20Nisachol%20Khawlueang%20%F0%9F%8C%B8&fontColor=ffffff&fontSize=38&fontAlignY=35&animation=fadeIn" width="100%" alt="Nisachol Khawlueang">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffafcc,50:ffc8dd,100:cdb4db&height=200&section=header&text=%F0%9F%8C%B8%20Nisachol%20Khawlueang%20%F0%9F%8C%B8&fontColor=8b3a62&fontSize=38&fontAlignY=35&animation=fadeIn" width="100%" alt="Nisachol Khawlueang">
 </p>
 
 <p align="center">
@@ -19,29 +19,29 @@
 
 <h2 align="center">🧁 Tech Stack & Tools 🧁</h2>
 <p align="center">
-  <img src="" alt="Python, PHP, VS Code, Google Cloud, Arduino">
+  <img src="https://skillicons.dev/icons?i=py,php,vscode,gcp,arduino&theme=light" alt="Python, PHP, VS Code, Google Cloud, Arduino">
 </p>
 
 <h2 align="center">🏆 My Certificates 🏆</h2>
-
-<table align="center">
-  <tr><th>🌸 Google AI Essentials 🌸</th></tr>
+<table align="center" width="100%">
+  <tr>
+    <th width="64%">🌸 Google AI Essentials</th>
+    <th width="36%">🎀 สร้างคลิปและโปสเตอร์ด้วย AI</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="LINK_GOOGLE" width="100%" alt="Google AI Essentials">
+    </td>
+    <td align="center" valign="middle">
+      <img src="LINK_AI_POSTER" width="100%" alt="สร้างคลิปและโปสเตอร์ด้วย AI">
+    </td>
+  </tr>
   <tr>
     <td align="center">
-      <br>
-      <img src="เกียร์ติบัติGoogle.JPG" width="600" alt="Google AI Essentials"><br><br>
       <sub>Google · Coursera · ก.ย. 2568</sub><br>
       <a href="https://coursera.org/verify/specialization/ES5AI4DFJ3GO"><img src="https://img.shields.io/badge/Verify-Certificate-ff8fab?style=flat-square&logo=coursera&logoColor=white" alt="Verify"></a>
     </td>
-  </tr>
-</table>
-
-<table align="center">
-  <tr><th>🎀 สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร 🎀</th></tr>
-  <tr>
     <td align="center">
-      <br>
-      <img src="เกียร์ติบัติAl.PNG" width="420" alt="สร้างคลิปและโปสเตอร์ด้วย AI"><br><br>
       <sub>ฝึกอบรม · ก.ค. 2569</sub><br>
       <img src="https://img.shields.io/badge/Training-Completed-cdb4db?style=flat-square" alt="Completed">
     </td>
