@@ -26,7 +26,4 @@
   <img src="https://streak-stats.demolab.com?user=Nisachol-008&theme=dark&hide_border=true" height="150" alt="GitHub Streak">
 </p>
 
-cd ~/Downloads/Nisachol-008
-git add cert-google-ai.jpg cert-ai-poster.png README.md
-git commit -m "Add certificate images"
-git push
+
