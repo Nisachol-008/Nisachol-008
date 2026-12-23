@@ -43,7 +43,7 @@
     </td>
     <td align="center">
       <sub>ฝึกอบรม · ก.ค. 2569</sub><br>
-      <img src="https://img.shields.io/badge/Training-Completed-cdb4db?style=flat-square" alt="Completed">
+      <img src="เกียร์ติบัติAl.PNG" alt="Completed">
     </td>
   </tr>
 </table>
