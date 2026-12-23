@@ -31,7 +31,7 @@
       <a href="https://coursera.org/verify/specialization/ES5AI4DFJ3GO"><img src="https://img.shields.io/badge/Verify-Certificate-14b8a6?style=flat-square&logo=coursera&logoColor=white" alt="Verify"></a>
     </td>
     <td align="center" valign="bottom" width="50%">
-      <img src="cert-ai-poster.png" height="220" alt="สร้างคลิปและโปสเตอร์ด้วย AI"><br><br>
+      <img src="เกียร์ติบัติGoogle.JPG" height="220" alt="สร้างคลิปและโปสเตอร์ด้วย AI"><br><br>
       <b>สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร</b><br>
       <sub>ฝึกอบรม · ก.ค. 2569</sub><br>
       <img src="https://img.shields.io/badge/Training-Completed-6366f1?style=flat-square" alt="Completed">
