@@ -29,7 +29,7 @@
   <tr>
     <td align="center">
       <br>
-      <img src="LINK_GOOGLE" width="600" alt="Google AI Essentials"><br><br>
+      <img src="เกียร์ติบัติGoogle.JPG" width="600" alt="Google AI Essentials"><br><br>
       <sub>Google · Coursera · ก.ย. 2568</sub><br>
       <a href="https://coursera.org/verify/specialization/ES5AI4DFJ3GO"><img src="https://img.shields.io/badge/Verify-Certificate-ff8fab?style=flat-square&logo=coursera&logoColor=white" alt="Verify"></a>
     </td>
