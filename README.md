@@ -30,7 +30,7 @@
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <img src="เกียร์ติบัติAl.PNG" width="100%" alt="Google AI Essentials">
+      <img src="เกียร์ติบัติGoogle.JPG" width="100%" alt="Google AI Essentials">
     </td>
   </tr>
   <tr>
@@ -40,7 +40,7 @@
     </td>
     <td align="center">
       <sub>ฝึกอบรม · ก.ค. 2569</sub><br>
-      <img src="https://img.shields.io/badge/Training-Completed-cdb4db?style=flat-square" alt="Completed">
+      <img src="เกียร์ติบัติAl.PNG" alt="Completed">
     </td>
   </tr>
 </table>
