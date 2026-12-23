@@ -40,12 +40,7 @@
 
 ---
 
-### 🏆 Certificates / เกียรติบัตรและประกาศนียบัตร
 
-| รายละเอียดเกียรติบัตร | ตัวอย่างใบประกาศนียบัตร |
-| :--- | :---: |
-| **Google AI Essentials**<br>🏢 **โดย:** Google & Coursera (5 Courses)<br>📅 **วันที่:** 18 กันยายน 2025<br>📚 **หัวข้อ:** Introduction to AI, Maximize Productivity With AI Tools, Discover the Art of Prompting, Use AI Responsibly, Stay Ahead of the AI Curve<br>🔗 [ตรวจสอบเกียรติบัตร (Verify)](https://coursera.org/verify/specialization/ESSAI4DFJ3GO) | <img src="เกียร์ติบัติอากูล.JPG" width="320" alt="Google AI Essentials Certificate" /> |
-| **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร**<br>🏢 **โดย:** มูลนิธิเพื่อการพัฒนาดิจิทัล, ATSI, Microsoft (ประเทศไทย), และบริษัท ไทรแองเกิ้ลซอฟท์ จำกัด<br>📅 **วันที่:** 25 กรกฎาคม พ.ศ. 2569 | *(หากต้องการแสดงรูป ให้แคปหน้าจอไฟล์ PDF เป็น .png/.jpg แล้วใส่ `<img src="ชื่อรูป.png" width="320" />`)* |
 
 ---
 
