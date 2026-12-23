@@ -39,7 +39,7 @@
   <tr>
     <td align="center">
       <sub>Google · Coursera · ก.ย. 2568</sub><br>
-      <a href="https://coursera.org/verify/specialization/ES5AI4DFJ3GO"><img src="เกียร์ติบัติGoogle.JPG" alt="Verify"></a>
+       <img src="เกียร์ติบัติGoogle.JPG" alt="Verify">
     </td>
     <td align="center">
       <sub>ฝึกอบรม · ก.ค. 2569</sub><br>
