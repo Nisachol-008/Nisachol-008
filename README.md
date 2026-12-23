@@ -47,11 +47,11 @@
         <strong>Google AI Essentials</strong><br />
         <sub>Google &amp; Coursera (Sep 18, 2025)</sub><br />
         <a href="https://coursera.org/verify/specialization/ESSAI4DFJ3GO" target="_blank" rel="noreferrer">
-          <img src="https://img.shields.io/badge/Verify-Certificate-0891b2?style=flat-square&logo=coursera&logoColor=white" alt="Verify" />
+          <img src="เกียร์ติบัติAl.pdf" alt="Verify" />
         </a>
       </td>
       <td align="center" width="50%">
-        <img src="./ai_poster_cert.jpg" alt="สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร" width="100%" />
+        <img src="./เกียร์ติบัติGoogle.jpg" alt="สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร" width="100%" />
         <br /><br />
         <strong>สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร</strong><br />
         <sub>มูลนิธิเพื่อการพัฒนาดิจิทัล / ATSI / Microsoft / ไทรแองเกิ้ลซอฟท์ (25 ก.ค. 2569)</sub>
