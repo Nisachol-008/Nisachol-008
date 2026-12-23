@@ -13,7 +13,8 @@
 </p>
 
 <p align="center">
-  
+  <a href="mailto:nisa_ch@icloud.com"><img src="https://img.shields.io/badge/Email-Contact_Me-ff8fab?style=for-the-badge&logo=icloud&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Nisachol-008"><img src="https://img.shields.io/badge/GitHub-Nisachol--008-b5838d?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 <h2 align="center">🧁 Tech Stack & Tools 🧁</h2>
@@ -29,20 +30,20 @@
   </tr>
   <tr>
     <td align="center" valign="middle">
-     
+      <img src="LINK_GOOGLE" width="100%" alt="Google AI Essentials">
     </td>
     <td align="center" valign="middle">
-      
+      <img src="LINK_AI_POSTER" width="100%" alt="สร้างคลิปและโปสเตอร์ด้วย AI">
     </td>
   </tr>
   <tr>
     <td align="center">
       <sub>Google · Coursera · ก.ย. 2568</sub><br>
-       <img src="เกียร์ติบัติGoogle.JPG" alt="Verify">
+      <a href="https://coursera.org/verify/specialization/ES5AI4DFJ3GO"><img src="https://img.shields.io/badge/Verify-Certificate-ff8fab?style=flat-square&logo=coursera&logoColor=white" alt="Verify"></a>
     </td>
     <td align="center">
       <sub>ฝึกอบรม · ก.ค. 2569</sub><br>
-      <img src="เกียร์ติบัติAl.PNG" alt="Completed">
+      <img src="https://img.shields.io/badge/Training-Completed-cdb4db?style=flat-square" alt="Completed">
     </td>
   </tr>
 </table>
